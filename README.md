@@ -1,0 +1,2 @@
+# Jihadaibot
+Jihadaitradermarketanlysis bot
